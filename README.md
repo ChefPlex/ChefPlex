@@ -78,7 +78,7 @@ A few working rules that came out of getting this wrong:
 
 Same principle as the program work: the plan is not the job, making sure the right thing actually happens is the job. Agents just made it cheaper to find out when it did not.
 
-The stack itself is private, since it is wired into my calendar, mail, and finances. The reusable parts get published here. Three of those checks are in [agent-guardrails](https://github.com/ChefPlex/agent-guardrails).
+The stack itself is private, since it is wired into my calendar, mail, and finances. The reusable parts get published here. Three of those checks are in [agent-guardrails](https://github.com/ChefPlex/agent-guardrails). How the stack is put together, and which parts are live, is in [A Personal Agent Stack](https://github.com/ChefPlex/tpm-lab/tree/main/personal-agent-stack).
 
 ## What I Work On
 
@@ -105,7 +105,7 @@ Not sure where to start? [**I need to…**](https://github.com/ChefPlex/tpm-temp
 | [learning-notes](https://github.com/ChefPlex/learning-notes) | A public notebook. Some of it will turn out to be wrong, which is rather the point |
 | [program-reporting-frameworks](https://github.com/ChefPlex/program-reporting-frameworks) | How to write a status report an executive can act on, and a steering deck that forces a decision |
 | [security-program-playbooks](https://github.com/ChefPlex/security-program-playbooks) | What I'd hand a TPM taking over an encryption or compliance program in their first week. Includes [enterprise RAG security](https://github.com/ChefPlex/security-program-playbooks/tree/main/enterprise-rag-security) - trust boundary, permission-aware retrieval, and a prompt injection threat model |
-| [tpm-lab](https://github.com/ChefPlex/tpm-lab) | Where I work on new projects and new frameworks for running them, and on how to get them done. First drafts: a post-quantum cryptography migration across a large enterprise, what one more change does to the finish date and the cost, and optimizing a PMO the business wants more from |
+| [tpm-lab](https://github.com/ChefPlex/tpm-lab) | Where I work on new projects and new frameworks for running them, and on how to get them done. First drafts: a post-quantum cryptography migration across a large enterprise, what one more change does to the finish date and the cost, optimizing a PMO the business wants more from, and running a contract engagement as the vendor. Also live, not a draft: [a personal agent stack](https://github.com/ChefPlex/tpm-lab/tree/main/personal-agent-stack), run like a program |
 | [tpm-templates](https://github.com/ChefPlex/tpm-templates) | The documents a program actually needs, kickoff to close-out, with notes on how each one usually fails |
 | [teaching-notes](https://github.com/ChefPlex/teaching-notes) | Explaining technical things to people who don't do them for a living, including the project management course I wrote and taught at Year Up. Slides, handouts, and what actually landed |
 | [tpm-toolbox](https://github.com/ChefPlex/tpm-toolbox) | The tools I kept using after the program ended: a tested status-report generator that records which Slack sources it read, and the Slack crawler skill |

@@ -135,7 +135,7 @@ June 2026 to present (part-time alongside my last months at Salesforce, which en
 **Director, Technical Program Management**  
 April 2018 to August 2026
 
-- Drove platform-wide encryption coverage from 10% to 80%+ across 100+ engineering teams and 300+ distributed services
+- Drove platform-wide encryption coverage from 10% to 80%+ across 100+ engineering teams and 300+ distributed services, and took one major customer's scope to 97% volume encryption across ~32,000 nodes
 - Led TLS 1.3 modernization in two sequenced workstreams, retiring 90% of legacy TLS 1.0/1.1 endpoints across 100+ services
 - Ran Platform Security's program governance across 20 programs, 100+ engineering teams and 300+ distributed services, coordinated without direct authority
 - Established program management from the ground up in the cryptography group, which had none, and moved it to on-time delivery within 6 months
@@ -144,7 +144,7 @@ April 2018 to August 2026
 - Directed the EU Digital Services Act (DSA) program to go-live ahead of the February 2024 enforcement deadline, holding response SLAs of 24 hours to 7 days by item type, owning transparency reporting to the EU, with status to executive leadership and the same briefings to the board of directors three or four times a year, on progress and on how the company would meet its ongoing DSA obligations
 - Ran Election Support readiness programs across several federal and international election cycles
 - Cut mean time to remediate (MTTR) for critical vulnerabilities from ~30 days to ~10 across 300+ platform services
-- Ran certificate issuance and secure key lifecycle programs on enterprise HSM infrastructure for a global customer base of 150,000+ organizations
+- Ran certificate issuance and secure key lifecycle programs on enterprise HSM infrastructure for a global customer base of 150,000+ organizations, and cut the services needing audit evidence collection from 49 to 5
 - Mentored and onboarded 8 to 10 technical program managers across Salesforce
 - Recovered an at-risk contract renewal with a major enterprise customer as the escalation point for their security inquiries. The customer renewed
 
@@ -179,6 +179,7 @@ April 2018 to August 2026
 
 - Led enterprise IT operations, infrastructure architecture, vendor management, and strategic technology planning for 8,000 members, on a $1M annual budget with a team of 3
 - Rebuilt the membership application: data entry got 25% faster, and it saved $100,000 a year
+- Migrated member management from Avectra to iMIS across SQL, ASP.NET and Crystal Reports, and mentored the IT staff through the cutover
 
 ## Certifications
 
